@@ -1,0 +1,11 @@
+latitude,longitude,elevation,utc_offset_seconds,timezone,timezone_abbreviation
+42.541664,4.4583435,0.0,0,GMT,GMT
+
+time,wave_height_max (m),wave_period_max (s),swell_wave_height_max (m)
+2026-11-29,0.76,5.35,0.72
+2026-11-30,0.78,4.70,0.40
+2026-12-01,0.54,4.10,0.34
+2026-12-02,0.52,4.85,0.48
+2026-12-03,0.62,4.10,0.46
+2026-12-04,0.66,3.85,0.62
+2026-12-05,0.12,3.00,0.10
