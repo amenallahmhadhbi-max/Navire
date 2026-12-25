@@ -1,0 +1,8 @@
+streamlit
+pydeck
+altair
+pandas
+numpy
+scipy
+neo4j
+ortools
