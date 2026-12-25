@@ -12,7 +12,17 @@ import streamlit as st
 
 import vitesse as m
 
+import vitesse as m
+
 st.set_page_config(page_title="AIDAcosma · aide à la navigation", layout="wide")
+
+# Sur Streamlit Cloud, les identifiants viennent des « Secrets » : on les copie dans l'environnement
+try:
+    for _k in ("NEO4J_URI", "NEO4J_USER", "NEO4J_PASSWORD"):
+        if _k in st.secrets and _k not in os.environ:
+            os.environ[_k] = str(st.secrets[_k])
+except Exception:
+    pass  # pas de secrets en local : on utilise les variables d'environnement
 
 # Coordonnées APPROXIMATIVES des ports (pour la carte seulement)
 PORTS = pd.DataFrame(
